@@ -370,9 +370,12 @@ async def on_message(message):
 
     if is_deck_code and card_ids:
 
-                try:
+        try:
+
             await message.add_reaction("⌛")
+
         except discord.HTTPException:
+
             pass
 
 
