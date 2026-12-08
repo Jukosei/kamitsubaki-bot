@@ -418,7 +418,7 @@ async def on_message(message):
 
                 await message.remove_reaction("⏳", client.user)
 
-            except discord.errors.Forbidden:
+            except discord.HTTPException:
 
                 pass
 
